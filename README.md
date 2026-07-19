@@ -23,17 +23,8 @@
 
 ---
 
-### 📊 Minhas Estatísticas do GitHub
+### ⚡ Status Atual
 
 <div align="center">
-  <a href="https://github.com/Linkadas">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Linkadas&show_icons=true&theme=radical&include_all_commits=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Linkadas&layout=compact&langs_count=6&theme=radical"/>
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <i>"Transformando ideias em interfaces incríveis."</i>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=435&lines=Transformando+ideias+em+c%C3%B3digo;Criando+interfaces+incr%C3%ADveis;Foco+em+alta+performance" alt="Typing SVG" />
 </div>
